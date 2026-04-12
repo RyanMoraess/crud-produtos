@@ -13,6 +13,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $price = $_POST['price'];
     $quantity = $_POST['quantity'];
 
+     if (empty($name) || empty($price) || empty($quantity)) {
+        die("Erro: Nome, Preço e Quantidade são obrigatórios!");
+    }
+
     $sql = "UPDATE produtos SET name=?, description=?, price=?, quantity=? WHERE id=?";
     $stmt = $pdo->prepare($sql);
     $stmt->execute([$name, $description, $price, $quantity, $id]);
