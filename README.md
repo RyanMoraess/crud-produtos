@@ -28,7 +28,7 @@ Sistema de cadastro de produtos desenvolvido com PHP, MySQL e Bootstrap.
 
 3. Acesse no navegador: http://localhost/crud-produtos/
 
-##Funcionalidades 
+## Funcionalidades 
 - Listar produtos
 - Cadastrar produto
 - Editar produto
